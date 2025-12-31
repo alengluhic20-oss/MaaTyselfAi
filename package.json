@@ -1,0 +1,45 @@
+{
+  "name": "maat-refugee-management-system",
+  "version": "1.0.0",
+  "description": "Refugee and Migrant Management System based on Maat's intervention at the 85th African Commission session",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "npm run build && node dist/validation.js",
+    "example": "npm run build && node dist/example.js",
+    "lint": "echo \"No linting configured yet\" && exit 0"
+  },
+  "keywords": [
+    "refugee-management",
+    "maat",
+    "african-commission",
+    "human-rights",
+    "egypt",
+    "law-164",
+    "hate-speech-prevention",
+    "international-donors",
+    "aboriginal-fire-dance"
+  ],
+  "author": "Maat Association",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/alengluhic20-oss/agluhicthyselfshallknowmaatag.vercel.app-",
+    "x-reference-commit": "9870c22bf2781a32cac77e91a752f1204d2b093b"
+  },
+  "dependencies": {
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.0.0",
+    "@types/react-dom": "^18.0.0",
+    "typescript": "^5.0.0"
+  },
+  "peerDependencies": {
+    "react": ">=17.0.0",
+    "react-dom": ">=17.0.0"
+  }
+}
